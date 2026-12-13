@@ -13,8 +13,8 @@ GEM
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
-    prism (2.1.0)
-    prism (2.1.0-x86_64-darwin)
+    prism (2.2.0)
+    prism (2.2.0-x86_64-darwin)
     puma (8.2.0)
       nio4r (~> 2.0)
     racc (1.8.1)
