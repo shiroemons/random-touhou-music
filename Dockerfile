@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # ベースイメージは digest で固定する（Renovate が tag と digest をまとめて更新する）
-FROM ruby:4.0.10-alpine@sha256:579f688444f89d9cbe8614d14b07d30fa08b442a80558fe17d1a9e350966b525 AS base
+FROM ruby:4.0.10-alpine@sha256:2683bb75460193a2a7c3bb63189929587a224bcdeeb01247361350a588969208 AS base
 
 WORKDIR /app
 
